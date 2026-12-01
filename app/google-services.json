@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619970665827",
+    "project_id": "itismob-paddleup",
+    "storage_bucket": "itismob-paddleup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619970665827:android:0eb884cff43752856e8756",
+        "android_client_info": {
+          "package_name": "com.example.itismobmco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVksUHeOZfara-a3VKvBMix0NjhdSVkbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
