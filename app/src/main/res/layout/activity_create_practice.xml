@@ -119,15 +119,15 @@
                         android:fontFamily="@font/nunito_regular"
                         android:hint="Practice Title / Session Name"
                         app:boxStrokeColor="@color/green_primary"
-                        app:hintTextColor="@color/green_primary">
+                        app:hintTextColor="@color/green_primary"
+                        app:placeholderText="e.g. Saturday Morning Practice">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etPracticeTitle"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/nunito_regular"
-                            android:inputType="textCapWords"
-                            android:text="Saturday Morning Practice" />
+                            android:inputType="textCapWords" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <!-- Date & Time Row -->
@@ -147,15 +147,17 @@
                             android:fontFamily="@font/nunito_regular"
                             android:hint="Date"
                             app:boxStrokeColor="@color/green_primary"
-                            app:hintTextColor="@color/green_primary">
+                            app:hintTextColor="@color/green_primary"
+                            app:placeholderText="Select date">
 
                             <com.google.android.material.textfield.TextInputEditText
                                 android:id="@+id/etPracticeDate"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                android:clickable="true"
+                                android:focusable="false"
                                 android:fontFamily="@font/nunito_regular"
-                                android:inputType="date"
-                                android:text="November 8, 2026" />
+                                android:inputType="none" />
                         </com.google.android.material.textfield.TextInputLayout>
 
                         <com.google.android.material.textfield.TextInputLayout
@@ -168,15 +170,15 @@
                             android:fontFamily="@font/nunito_regular"
                             android:hint="Time"
                             app:boxStrokeColor="@color/green_primary"
-                            app:hintTextColor="@color/green_primary">
+                            app:hintTextColor="@color/green_primary"
+                            app:placeholderText="e.g. 6:00 AM - 8:30 AM">
 
                             <com.google.android.material.textfield.TextInputEditText
                                 android:id="@+id/etPracticeTime"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:fontFamily="@font/nunito_regular"
-                                android:inputType="time"
-                                android:text="6:00 AM - 8:30 AM" />
+                                android:inputType="text" />
                         </com.google.android.material.textfield.TextInputLayout>
                     </LinearLayout>
 
@@ -190,15 +192,15 @@
                         android:fontFamily="@font/nunito_regular"
                         android:hint="Venue / Location"
                         app:boxStrokeColor="@color/green_primary"
-                        app:hintTextColor="@color/green_primary">
+                        app:hintTextColor="@color/green_primary"
+                        app:placeholderText="e.g. Manila Bay Boathouse, Roxas Blvd">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etPracticeVenue"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/nunito_regular"
-                            android:inputType="textPostalAddress"
-                            android:text="Manila Bay Boathouse, Roxas Blvd" />
+                            android:inputType="textPostalAddress" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <!-- RSVP Deadline -->
@@ -213,15 +215,15 @@
                         app:boxStrokeColor="@color/green_primary"
                         app:helperText="Paddlers must confirm attendance before this date"
                         app:helperTextTextColor="@color/green_primary"
-                        app:hintTextColor="@color/green_primary">
+                        app:hintTextColor="@color/green_primary"
+                        app:placeholderText="e.g. December 3, 2026, 8:00 PM">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etRsvpDeadline"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/nunito_regular"
-                            android:inputType="text"
-                            android:text="November 5, 2026, 8:00 PM" />
+                            android:inputType="text" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <!-- Target Boat Size / Capacity -->
@@ -255,7 +257,8 @@
                         android:fontFamily="@font/nunito_regular"
                         android:hint="Reminders &amp; Special Equipment (Optional)"
                         app:boxStrokeColor="@color/green_primary"
-                        app:hintTextColor="@color/green_primary">
+                        app:hintTextColor="@color/green_primary"
+                        app:placeholderText="e.g. Bring hydration, personal paddle, and PFD.">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etPracticeNotes"
@@ -264,8 +267,7 @@
                             android:fontFamily="@font/nunito_regular"
                             android:gravity="top|start"
                             android:inputType="textMultiLine"
-                            android:lines="3"
-                            android:text="Bring hydration, personal paddle, and PFD. Warm-up starts promptly at 5:45 AM." />
+                            android:lines="3" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                 </LinearLayout>

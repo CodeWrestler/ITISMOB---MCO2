@@ -505,29 +505,32 @@
                         android:textSize="15sp" />
 
                     <TextView
+                        android:id="@+id/tvStrokersSummary"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:fontFamily="@font/nunito_regular"
-                        android:text="• Strokers (Rows 1-2): 4 paddlers (Tempo &amp; Rhythm)"
+                        android:text="• Strokers (Rows 1-2): 0 paddlers (Tempo &amp; Rhythm)"
                         android:textColor="@color/black"
                         android:textSize="13sp" />
 
                     <TextView
+                        android:id="@+id/tvEngineSummary"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:fontFamily="@font/nunito_regular"
-                        android:text="• Engine Room (Rows 3-8): 12 paddlers (Maximum Power)"
+                        android:text="• Engine Room (Rows 3-8): 0 paddlers (Maximum Power)"
                         android:textColor="@color/black"
                         android:textSize="13sp" />
 
                     <TextView
+                        android:id="@+id/tvRocketsSummary"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:fontFamily="@font/nunito_regular"
-                        android:text="• Rockets / Stern (Rows 9-10): 4 paddlers (Wash Acceleration)"
+                        android:text="• Rockets / Stern (Rows 9-10): 0 paddlers (Wash Acceleration)"
                         android:textColor="@color/black"
                         android:textSize="13sp" />
 
